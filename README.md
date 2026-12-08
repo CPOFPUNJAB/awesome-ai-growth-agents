@@ -99,6 +99,9 @@ Model Context Protocol servers that connect an AI agent to CRMs, ads platforms, 
 - [Revnu MCP](https://revnu.com/mcp?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-growth-agents) - Remote MCP server for Revnu: review and approve work, hand over jobs and read results by channel.
 - [Salesforce DX MCP Server](https://github.com/salesforcecli/mcp) - Salesforce's MCP server for working with Salesforce orgs.
 - [Stripe MCP](https://docs.stripe.com/mcp) - Stripe's MCP server for using the Stripe API from AI clients.
+- [SwiftForged B2B Signal Radar MCP](https://apify.com/swiftforged/b2b-signal-startup-lead-radar-mcp) - Remote MCP server scanning Hacker News, Product Hunt, Reddit, Google News funding and GitHub Trending with 0–100 lead scoring and `newOnly` daily alerts.
+- [SwiftForged B2B Web Intel MCP](https://apify.com/swiftforged/b2b-web-intel-mcp) - 10-tool Remote MCP server for clean LLM Markdown, B2B contact and tech stack enrichment, ad pixel detection, and DNS/SSL/DMARC checks.
+- [SwiftForged Reddit Buying-Intent MCP](https://apify.com/swiftforged/reddit-buying-intent-mcp) - Remote MCP server extracting Reddit posts and threads with 0–100 buying-intent lead scoring and `newOnly` incremental monitoring.
 
 ## Agent skills for marketing and sales
 
